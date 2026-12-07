@@ -44,10 +44,10 @@
 
 ### 💡 Beyond The Code
 
-📖 Always curious to learn new things.
-💡 Turning ideas into practical solutions.
-🌱 Believe in consistency over perfection.
-🤝 Open to learning and collaborating with experienced developers.
+- 📖 Always curious to learn new things.
+- 💡 Turning ideas into practical solutions.
+- 🌱 Believe in consistency over perfection.
+- 🤝 Open to learning and collaborating with experienced developers.
 
 <div align="center">
 ---
